@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emilia - Mis 15</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;display:flex;align-items:center;
+justify-content:center;padding:20px;color:#fff;
+font-family:Georgia,serif;text-align:center;
+background:radial-gradient(ellipse at top,#354b78,#111c38 55%,#080e20);
+}
+.card{
+width:100%;max-width:480px;padding:40px 22px;
+border:1px solid #c5cde0;border-radius:25px;
+background:#101c35dd;box-shadow:0 15px 50px #0008;
+}
+.small{letter-spacing:4px;font:11px Arial;color:#c6d0e4}
+h1{font-size:55px;letter-spacing:8px;font-weight:normal;margin:30px 0 5px}
+h2{font-weight:normal;font-style:italic;color:#d9e0ef}
+.line{width:65px;height:1px;background:#d9c9a5;margin:25px auto}
+p{line-height:1.7}
+button,a{
+display:inline-block;padding:13px 20px;margin:7px;
+border:1px solid #d9e0ef;border-radius:25px;
+background:transparent;color:white;text-decoration:none;
+font:12px Arial;letter-spacing:1px;cursor:pointer
+}
+#detalle{display:none}
+.fecha{font-size:25px}
+.info{font:14px Arial;line-height:1.8;color:#e0e6f2}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="small">UNA NOCHE PARA RECORDAR</div>
+<h1>EMILIA</h1>
+<h2>Mis 15 años</h2>
+<div class="line"></div>
+<p>Hay momentos que se vuelven inolvidables cuando los compartimos con las personas que queremos.<br>¡Me encantaría que estés!</p>
+
+<button onclick="document.getElementById('detalle').style.display='block';this.style.display='none'">
+ABRIR INVITACIÓN
+</button>
+
+<div id="detalle">
+<div class="line"></div>
+<div class="small">TE ESPERO PARA CELEBRAR</div>
+<p class="fecha">6 de febrero de 2027</p>
+<p class="small">21:00 HS</p>
+<div class="line"></div>
+<div class="small">LUGAR</div>
+<p class="info"><b>Solares del Norte</b><br>
+Ecuador 4240<br>Manuel Alberti, Buenos Aires</p>
+<div class="small">DRESS CODE</div>
+<p class="info">Elegante sport</p>
+
+<a href="https://wa.me/5493484235225?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%2015%20de%20Emilia" target="_blank">CONFIRMAR ASISTENCIA</a>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Ecuador+4240+Manuel+Alberti+Buenos+Aires" target="_blank">CÓMO LLEGAR</a>
+
+<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=15+de+Emilia&dates=20270207T000000/20270207T040000" target="_blank">AGENDAR FECHA</a>
+</div>
+<div class="line"></div>
+<div class="small">CON CARIÑO, EMILIA ✦</div>
+</div>
+</body>
+</html>
